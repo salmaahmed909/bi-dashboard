@@ -4,7 +4,7 @@ An interactive sales dashboard built with Streamlit and Plotly.
 
 ## Live demo
 
-[Add your Streamlit Community Cloud URL here]
+(https://bi-dashboard-fr7jsgtahburf5eas6dcis.streamlit.app)
 
 ## Features
 
